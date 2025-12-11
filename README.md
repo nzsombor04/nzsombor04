@@ -1,4 +1,4 @@
-Welcome to my GitHub profile!
+# 👋 Welcome to my GitHub profile!
 
 I am a Computer Engineering student at **Óbuda University**, focusing mainly on **web development**, building modern **C# / .NET backend** and **Angular frontend** applications. I enjoy creating stable and scalable systems that solve real-world problems.
 
@@ -13,13 +13,21 @@ I am a Computer Engineering student at **Óbuda University**, focusing mainly on
 
 ---
 
-## 🚀 What I'm currently working on
-- Developing modern web applications (backend + frontend)  
-- Building REST APIs using ASP.NET  
-- Creating Angular applications with component-based architecture  
-- Setting up and automating services in Linux server environments  
-- Designing CI/CD pipelines with GitHub Actions  
-- Optimizing deployment and hosting workflows
+## 🚀 Completed Projects
+- **EduShare** – a fully completed team project developed using **SCRUM methodology**  
+  - Backend: C#, .NET, Entity Framework  
+  - Frontend: Angular, TypeScript  
+  - Deployment: Docker containers  
+  - A scalable, collaborative platform built with clean architecture  
+  - **Live site:** [https://edushareoe.hu](https://edushareoe.hu)  
+  - **Test site with seed data:** [https://test.edushareoe.hu](https://test.edushareoe.hu)
+
+- Other modern web applications (backend + frontend)  
+- REST APIs built with ASP.NET  
+- Angular applications using component-based architecture  
+- CI/CD pipelines designed with GitHub Actions  
+- Linux server setup and service automation  
+- Deployment and hosting workflow optimization
 
 ---
 
